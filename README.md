@@ -225,7 +225,7 @@ TailwindCSS
 
 <p align="center">
 
-<img src="https://leetcard.jacoblin.cool/kaustubh207?theme=dark&font=Karma"/>
+<img src="https://leetcard.jacoblin.cool/kstbh07?theme=dark&font=Karma"/>
 
 </p>
 
