@@ -1,37 +1,37 @@
 <h1 align="center">Hi 👋, I'm Kaustubh Sen</h1>
-<h3 align="center">AI & ML Engineer | Backend Developer | Open Source Contributor</h3>
+
+<h3 align="center">
+AI & ML Developer • Backend Developer • Open Source Contributor
+</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+%26+ML+Developer;Backend+Developer;Open+Source+Contributor;Hackathon+Finalist;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=00C8FF&center=true&vCenter=true&width=700&lines=AI+%26+ML+Developer;Backend+Developer;Open+Source+Contributor;Hackathon+Winner;Building+Cool+Stuff+with+AI" />
 </p>
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Kaustubhsenwrks&label=Profile%20Views&color=0e75b6&style=flat"/>
-
+<img src="https://komarev.com/ghpvc/?username=Kstbh07&label=Profile+Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
 # 💫 About Me
 
-🎓 B.Tech CSE (AI &ML) @ GGITS (RGPV)
+🎓 B.Tech Computer Science (AI & ML)
 
-💻 AI/ML Developer
+💻 Backend Developer
 
-⚙ Backend Developer
+🤖 AI/ML Enthusiast
 
 🌍 Open Source Contributor
 
+📖 Published Author
+**The Archive Of Unwritten Futures**
+
 🏆 1st Runner-up — Genethon National Hackathon
 
-🥉 2nd Runner-up — FOSS Hack localhost:Jabalpur 2026
+🥉 2nd Runner-up — FOSS Hack localhost:Jabalpur
 
-📚 Published Author
-
-👨‍💼 Chief Strategy Officer @ AIALCHEMIST
-
-🚀 Building AI-powered products and scalable backend systems.
+🚀 Passionate about building AI-powered applications and scalable backend systems.
 
 📍 Jabalpur, Madhya Pradesh, India
 
@@ -39,79 +39,77 @@
 
 # 🚀 Featured Projects
 
-## 🔹 OpenPulse
+## 🌌 OpenPulse
 
-> AI Powered GitHub Dependency Explorer
+AI Powered GitHub Dependency Explorer
 
-- AI powered dependency visualization
-- Interactive 3D Graph
+✨ Features
+
+- Interactive 3D Dependency Graph
 - FastAPI Backend
 - React Three Fiber
-- Deployed on Render + Vercel
+- AI Assisted Analysis
+- Render + Vercel Deployment
 
 **Tech**
 
 FastAPI • React • ThreeJS • React Three Fiber • Python
 
-🔗 Live:
-https://openpulse.vercel.app
-
 ---
 
-## 🔹 Votex
+## 🗳️ Votex
 
-AI-powered Election & Voting Management Platform
+AI Powered Smart Election & Voting Platform
 
 Features
 
 - Authentication
 - Dashboard
 - Analytics
-- AI powered insights
-- Secure backend
+- Secure Voting
+- AI Insights
 
-Tech
+Tech Stack
 
-Next.js
-Node.js
-Express
-MongoDB
-AI
+Next.js • Node.js • Express • MongoDB
 
 ---
 
-## 🔹 AlgoVisualizer
+## 📊 AlgoVisualizer
 
 Interactive visualization platform for
 
 - Sorting Algorithms
-- Pathfinding
 - Graph Algorithms
+- Path Finding
 
 Tech
 
-Django
-Python
-JavaScript
-MySQL
+Django • Python • JavaScript • MySQL
+
+Repository
 
 https://github.com/team-vasiliades/algovisualizer
 
 ---
 
-## 🔹 SafeTNet
+## 🛡 SafeTNet
 
-AI based Tourist Safety Platform
+AI Based Tourist Safety Platform
 
-- Smart emergency alerts
-- Route recommendations
-- AI based assistance
+- Smart Alerts
+- Route Suggestions
+- Emergency Assistance
 
 ---
 
-## 🔹 Portfolio Website
+## 🌐 Portfolio
 
-Modern Portfolio
+Modern Developer Portfolio
+
+https://kaustubh-sen.vercel.app/
+
+Built using
 
 Next.js
 
@@ -119,19 +117,15 @@ TypeScript
 
 TailwindCSS
 
-ThreeJS
-
-https://kaustubh-sen.vercel.app
-
 ---
 
 # 🏆 Achievements
 
-🥇 1st Runner-up — Genethon 2024
+🥇 1st Runner-up — Genethon National Hackathon
 
-🥉 2nd Runner-up — FOSS Hack localhost:Jabalpur 2026
+🥉 2nd Runner-up — FOSS Hack localhost:Jabalpur
 
-🏅 Top Team — Pears Global Hackathon
+🏅 Pears Global Hackathon
 
 📖 Published Author
 
@@ -141,137 +135,136 @@ https://kaustubh-sen.vercel.app
 
 # 💼 Experience
 
-### AI/ML Developer Intern
+## AI/ML Developer Intern
 
 **Cerope**
 
 - AI Chatbot Development
 - Backend APIs
-- AI Integrations
 - NLP
-- Model Research
+- AI Integrations
+- Prompt Engineering
 
 ---
 
-### Open Source Contributor
+## Open Source Contributor
 
-GirlScript Summer of Code
-
-Open Source Connect India
+- GirlScript Summer of Code
+- Open Source Connect India
 
 ---
 
-# 🛠 Tech Stack
+# 💻 Tech Stack
 
 ### Languages
 
-![Python](https://skillicons.dev/icons?i=python)
-![cpp](https://skillicons.dev/icons?i=cpp)
-![java](https://skillicons.dev/icons?i=java)
-![js](https://skillicons.dev/icons?i=javascript)
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript"/>
+</p>
 
 ### Backend
 
-![django](https://skillicons.dev/icons?i=django)
-
-![flask](https://skillicons.dev/icons?i=flask)
-
-![nodejs](https://skillicons.dev/icons?i=nodejs)
-
-![fastapi](https://skillicons.dev/icons?i=fastapi)
+<p>
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs,express"/>
+</p>
 
 ### Frontend
 
-![react](https://skillicons.dev/icons?i=react)
-
-![nextjs](https://skillicons.dev/icons?i=nextjs)
-
-![ts](https://skillicons.dev/icons?i=typescript)
-
-![tailwind](https://skillicons.dev/icons?i=tailwind)
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css"/>
+</p>
 
 ### Database
 
-![mysql](https://skillicons.dev/icons?i=mysql)
-
-![postgres](https://skillicons.dev/icons?i=postgres)
-
-![mongodb](https://skillicons.dev/icons?i=mongodb)
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
+</p>
 
 ### Tools
 
-Git
-
-GitHub
-
-Docker
-
-Postman
-
-VS Code
-
-Render
-
-Vercel
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,vercel"/>
+</p>
 
 ---
 
 # 📜 Certifications
 
-✅ Oracle OCI AI Foundations Associate
-
-✅ AWS Machine Learning Foundations
-
-✅ AWS Generative AI
-
-✅ Cisco C/C++/Python
-
-✅ HackerRank SQL Advanced
-
-✅ Microsoft Mastering GitHub
+- Oracle OCI AI Foundations Associate
+- AWS Machine Learning Foundations
+- AWS Generative AI
+- Microsoft Mastering GitHub
+- HackerRank SQL Advanced
+- Cisco Python / C / C++
 
 ---
 
 # 📊 GitHub Stats
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kaustubhsenwrks&show_icons=true&theme=tokyonight&hide_border=true"/>
+<p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaustubhsenwrks&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kstbh07&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kstbh07&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
 
 # 🔥 GitHub Streak
 
-<img src="https://streak-stats.demolab.com?user=Kaustubhsenwrks&theme=tokyonight&hide_border=true"/>
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Kstbh07&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
 
-# 🏆 GitHub Trophies
+# 💻 LeetCode
 
-<img src="https://github-profile-trophy.vercel.app/?username=Kaustubhsenwrks&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<p align="center">
 
----
+<img src="https://leetcard.jacoblin.cool/kaustubh207?theme=dark&font=Karma"/>
 
-# 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaustubhsenwrks&theme=tokyo-night"/>
+</p>
 
 ---
 
 # 🌐 Connect With Me
 
-[Portfolio](https://kaustubh-sen.vercel.app)
+<p align="center">
 
-[LinkedIn](https://www.linkedin.com/in/kaustubh-sen-091380328/)
+<a href="mailto:kaustubhsen2707@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-[GitHub](https://github.com/Kaustubhsenwrks)
+<a href="https://www.linkedin.com/in/kaustubh-sen-091380328/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
 
-[LeetCode](https://leetcode.com/u/kaustubh207/)
+<a href="https://github.com/Kstbh07">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-[X](https://x.com/Kaustubhsenwrks)
+<a href="https://leetcode.com/u/kaustubh207/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
+</a>
 
-Email: **kaustubhsen2707@gmail.com**
+<a href="https://x.com/Kaustubhsenwrks">
+<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x"/>
+</a>
+
+<a href="https://kaustubh-sen.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
+</a>
+
+</p>
 
 ---
 
-⭐ *"Building practical AI solutions that solve real-world problems."*
+<p align="center">
+
+⭐ *Building practical AI solutions for real-world problems.*
+
+</p>
