@@ -227,25 +227,7 @@ TailwindCSS
 
 ---
 
-# 💻 LeetCode
 
-<p align="center">
-
-<img src="https://leetcard.jacoblin.cool/kstbh07?theme=dark&font=Karma"/>
-
-</p>
-
-# 💻 Codeforces
-
-<p align="center">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=kausubh027&theme=github_dark&disable_animations=false&show_icons=true&force_username=true"/>
-</p>
-
-# 💻 Codeforces
-
-<p align="center">
-  <img src="https://codeforces-readme-stats.vercel.app/api/badge?username=kausubh027"/>
-</p>
 
 # 💻 Competitive Programming
 
